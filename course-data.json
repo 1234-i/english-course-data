@@ -1,0 +1,60 @@
+{
+  "courses": [
+    {
+      "course_name": "购物与询问 (1)",
+      "sentences": [
+        {"chinese": "打扰一下", "english": "Excuse me", "soundmark": "/ɪkˈskjuːs/ /miː/"},
+        {"chinese": "构成疑问句", "english": "do", "soundmark": "/duː; də/"},
+        {"chinese": "你", "english": "you", "soundmark": "/juː; j/"},
+        {"chinese": "有", "english": "have", "soundmark": "/hæv/"},
+        {"chinese": "这件衬衫", "english": "this shirt", "soundmark": "/ðɪs/ /ʃɜːt/"},
+        {"chinese": "有这件衬衫吗？", "english": "do you have this shirt", "soundmark": "/duː; də/ /juː; jʊ/ /hæv/ /ðɪs/ /ʃɜːt/"},
+        {"chinese": "请问，这件衬衫有货吗", "english": "Excuse me, do you have this shirt", "soundmark": "/ɪkˈskjuːs/ /miː/ /duː; də/ /juː; jʊ/ /hæv/ /ðɪs/ /ʃɜːt/"},
+        {"chinese": "在...里", "english": "in", "soundmark": "/ɪn/"},
+        {"chinese": "较小的尺寸", "english": "a smaller size", "soundmark": "/ə/ /ˈsmɔːlər/ /saɪz/"},
+        {"chinese": "有小一码的吗？", "english": "in a smaller size", "soundmark": "/ɪn/ /ə/ /ˈsmɔːlər/ /saɪz/"},
+        {"chinese": "请问，这件衬衫有小一号的吗？", "english": "Excuse me, do you have this shirt in a smaller size?", "soundmark": "/ɪkˈskjuːs/ /miː/ /duː; də/ /juː; jʊ/ /hæv/ /ðɪs/ /ʃɜːt/ /ɪn/ /ə/ /ˈsmɔːlər/ /saɪz/"}
+      ]
+    },
+    {
+      "course_name": "购物与询问 (2)",
+      "sentences": [
+        {"chinese": "能", "english": "Could", "soundmark": "/kʊd/"},
+        {"chinese": "你", "english": "you", "soundmark": "/juː; j/"},
+        {"chinese": "帮助我", "english": "help me", "soundmark": "/help/ /miː/"},
+        {"chinese": "找到", "english": "find", "soundmark": "/faɪnd/"},
+        {"chinese": "乳制品区", "english": "the dairy section", "soundmark": "/ðə/ /ˈderi/ /ˈsekʃ(ə)n/"},
+        {"chinese": "你能帮我找到乳制品区吗", "english": "Could you help me find the dairy section", "soundmark": "/kʊd/ /juː; j/ /help/ /miː/ /faɪnd/ /ðə/ /ˈderi/ /ˈsekʃ(ə)n/"}
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
